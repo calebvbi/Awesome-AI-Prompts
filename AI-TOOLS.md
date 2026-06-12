@@ -15,3 +15,4 @@
 - [MidJourney (image generation)](https://www.midjourney.com/)
 - [RunwayML (video generation)](https://runwayml.com/)
 - [Notion AI](https://www.notion.so/product/ai)
+- [CreatorSkills](https://creatorskills.co) — Marketplace of 30+ downloadable AI skills for content creators (YouTube scripting, sponsorship analysis, audience growth). Works with Claude & ChatGPT.
